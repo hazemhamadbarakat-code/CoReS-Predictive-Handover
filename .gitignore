@@ -1,0 +1,4 @@
+node_modules/
+report-results/
+out/
+.DS_Store

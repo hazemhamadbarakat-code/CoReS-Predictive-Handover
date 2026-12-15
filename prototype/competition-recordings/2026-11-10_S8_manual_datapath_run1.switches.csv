@@ -1,0 +1,5 @@
+switch_no,t_ms,wall_clock,from_path,to_path,reason,decided_by,command_ms,call_packets_sent,call_packets_lost,call_loss_pct,longest_gap_ms,worst_call_rtt_ms,tunnel_seen_on
+1,10200,2026-11-09T20:57:31.581Z,wifi_1,5g_1,MANUAL,person,0.1,150,0,0,0,82.6,Mobile (tunnel KB/s Wi-Fi 0; Mobile 13.9; relay re-pointed 1x)
+2,22000,2026-11-09T20:57:43.579Z,5g_1,wifi_1,MANUAL,person,0.5,150,0,0,0,70,Wi-Fi (tunnel KB/s Wi-Fi 6.4; Mobile 0; relay re-pointed 1x)
+3,33800,2026-11-09T20:57:55.581Z,wifi_1,5g_1,MANUAL,person,0.2,150,0,0,0,118.9,Mobile (tunnel KB/s Wi-Fi 0; Mobile 7.8; relay re-pointed 1x)
+4,45600,2026-11-09T20:58:07.551Z,5g_1,wifi_1,MANUAL,person,0.1,150,0,0,0,68.3,Wi-Fi (tunnel KB/s Wi-Fi 7.6; Mobile 0; relay re-pointed 1x)

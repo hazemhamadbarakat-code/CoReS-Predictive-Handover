@@ -1,0 +1,27 @@
+{
+  "file": "2026-11-09_T0_baseline_run3.csv",
+  "started": "2026-11-09T06:36:42.155Z",
+  "stopped": "2026-11-09T06:37:44.674Z",
+  "seconds": 60.2,
+  "computer": "Matebook-D16",
+  "selfTest": false,
+  "server": "<SERVER_IP>:9000",
+  "wifiAdapter": "Wi-Fi",
+  "cellAdapter": "Ethernet 3",
+  "phoneSim": 0,
+  "phoneOperator": "e&",
+  "wifiNetwork": "Hamad5-5G",
+  "settings": {
+    "probeRate": 50,
+    "rowMs": 200,
+    "windowMs": 1000,
+    "lateMs": 500
+  },
+  "adjustments": [
+    "Mobile signal: phone RSRP + 30 dB so it fits the algorithm's Wi-Fi signal scale (raw value kept in rssi_raw_dbm). Competition quick fix; future versions give each technology its own scale.",
+    "Wi-Fi signal: from netsh; when only a percentage is available, dBm = % / 2 - 100 (approximation).",
+    "Bandwidth: Wi-Fi uses the link rate Windows reports (an estimate); mobile uses a fixed 25 Mbps estimate.",
+    "Rows with rssi_source \"unavailable\" use a neutral -65 dBm because no reading existed.",
+    "Delay, loss and jitter are measured, not adjusted."
+  ]
+}

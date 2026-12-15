@@ -1,0 +1,459 @@
+t_ms,path_id,rssi_dbm,rtt_ms,loss_pct,jitter_ms,bw_mbps,link_up,rssi_raw_dbm,rssi_source,bw_source,network,probes_counted,probes_lost,replies,traffic_on,cores_choice,cores_state,mode,call_rtt_ms,call_loss_pct,wall_clock
+0,wifi_1,-46,33.6,0,3.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,36.1,0,2026-11-09T19:07:31.992Z
+0,5g_1,-73,52.9,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,36.1,0,2026-11-09T19:07:31.992Z
+200,wifi_1,-46,33.4,0,3.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,36,0,2026-11-09T19:07:32.195Z
+200,5g_1,-73,53.1,0,6.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,36,0,2026-11-09T19:07:32.195Z
+400,wifi_1,-46,31.1,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,53,wifi_1,wifi_1,STABLE,manual,34.9,0,2026-11-09T19:07:32.399Z
+400,5g_1,-73,50.2,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,52,wifi_1,wifi_1,STABLE,manual,34.9,0,2026-11-09T19:07:32.399Z
+600,wifi_1,-46,30.7,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:07:32.600Z
+600,5g_1,-73,49.4,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:07:32.600Z
+800,wifi_1,-46,30.6,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:07:32.800Z
+800,5g_1,-73,48.9,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:07:32.800Z
+1000,wifi_1,-46,35.3,0,4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,37,0,2026-11-09T19:07:33.005Z
+1000,5g_1,-73,47.8,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,37,0,2026-11-09T19:07:33.005Z
+1200,wifi_1,-46,35.1,0,4.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,36.8,0,2026-11-09T19:07:33.208Z
+1200,5g_1,-73,47,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,36.8,0,2026-11-09T19:07:33.208Z
+1400,wifi_1,-46,35.4,0,4.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,37.1,0,2026-11-09T19:07:33.411Z
+1400,5g_1,-73,47,0,3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,37.1,0,2026-11-09T19:07:33.411Z
+1600,wifi_1,-46,35.5,0,4.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,37.1,0,2026-11-09T19:07:33.610Z
+1600,5g_1,-73,46.7,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,37.1,0,2026-11-09T19:07:33.610Z
+1800,wifi_1,-46,35.8,0,4.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,37.5,0,2026-11-09T19:07:33.814Z
+1800,5g_1,-73,46.8,0,2.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,37.5,0,2026-11-09T19:07:33.814Z
+2000,wifi_1,-46,30.9,0,1.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:07:34.015Z
+2000,5g_1,-73,47.3,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:07:34.015Z
+2200,wifi_1,-46,31,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,wifi_1,wifi_1,STABLE,manual,32.8,0,2026-11-09T19:07:34.221Z
+2200,5g_1,-73,47.3,0,3.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,32.8,0,2026-11-09T19:07:34.221Z
+2400,wifi_1,-46,30.6,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:34.421Z
+2400,5g_1,-73,47.3,0,3.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:34.421Z
+2600,wifi_1,-46,30.2,0,1.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:34.622Z
+2600,5g_1,-73,47,0,2.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:34.622Z
+2800,wifi_1,-46,30,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:34.823Z
+2800,5g_1,-73,47.1,0,2.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:34.823Z
+3000,wifi_1,-46,30.1,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:35.022Z
+3000,5g_1,-73,46.8,0,2.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:35.022Z
+3200,wifi_1,-46,30.1,0,0.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:35.226Z
+3200,5g_1,-73,46.8,0,2.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:35.226Z
+3400,wifi_1,-46,30.5,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:35.429Z
+3400,5g_1,-73,46.8,0,2.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:35.429Z
+3600,wifi_1,-46,30.4,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:35.629Z
+3600,5g_1,-73,46.8,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:35.629Z
+3800,wifi_1,-46,30.3,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,51,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:35.833Z
+3800,5g_1,-73,47.1,0,3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:35.833Z
+4000,wifi_1,-46,30.1,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:36.035Z
+4000,5g_1,-73,47.4,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:36.035Z
+4200,wifi_1,-46,30.1,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:36.235Z
+4200,5g_1,-73,47.1,0,3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:36.235Z
+4400,wifi_1,-46,30.3,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:36.436Z
+4400,5g_1,-73,47.7,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:36.436Z
+4600,wifi_1,-46,30.5,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:36.640Z
+4600,5g_1,-73,47.6,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:36.640Z
+4800,wifi_1,-46,30.6,0,1.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:07:36.843Z
+4800,5g_1,-73,48.3,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:07:36.843Z
+5000,wifi_1,-46,30.6,0,1.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:37.045Z
+5000,5g_1,-73,47.8,0,3.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:37.045Z
+5200,wifi_1,-46,30.6,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:37.253Z
+5200,5g_1,-73,48.4,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:37.253Z
+5400,wifi_1,-46,30.5,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:37.459Z
+5400,5g_1,-73,47.5,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:37.459Z
+5600,wifi_1,-46,30.5,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:37.662Z
+5600,5g_1,-73,47.7,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:37.662Z
+5800,wifi_1,-46,30.6,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:37.865Z
+5800,5g_1,-73,47,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:37.865Z
+6000,wifi_1,-46,30.6,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:38.065Z
+6000,5g_1,-73,47,0,2.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:07:38.065Z
+6200,wifi_1,-46,30.7,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:38.272Z
+6200,5g_1,-73,47.6,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:38.272Z
+6400,wifi_1,-46,30.1,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:38.472Z
+6400,5g_1,-73,48.2,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:38.472Z
+6600,wifi_1,-46,30.1,0,0.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:38.674Z
+6600,5g_1,-73,48,0,4.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:38.674Z
+6800,wifi_1,-46,30,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:38.873Z
+6800,5g_1,-73,48.3,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:38.873Z
+7000,wifi_1,-46,30.3,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:39.076Z
+7000,5g_1,-73,48.6,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:39.076Z
+7200,wifi_1,-46,30.3,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:39.279Z
+7200,5g_1,-73,48,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:39.279Z
+7400,wifi_1,-46,30.3,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:39.479Z
+7400,5g_1,-73,48.9,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:39.479Z
+7600,wifi_1,-46,30.3,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:39.685Z
+7600,5g_1,-73,49.4,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:39.685Z
+7800,wifi_1,-46,30.1,0,0.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:39.889Z
+7800,5g_1,-73,49.3,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:39.889Z
+8000,wifi_1,-46,30,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:40.089Z
+8000,5g_1,-73,48.8,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:07:40.089Z
+8200,wifi_1,-46,30.3,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:40.290Z
+8200,5g_1,-73,48.4,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:40.290Z
+8400,wifi_1,-46,30.4,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:40.494Z
+8400,5g_1,-73,47.2,0,3.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:40.494Z
+8600,wifi_1,-46,30.5,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,34.8,0,2026-11-09T19:07:40.696Z
+8600,5g_1,-73,47.2,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,34.8,0,2026-11-09T19:07:40.696Z
+8800,wifi_1,-46,30.7,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,51,5g_1,wifi_1,STABLE,manual,39.8,0,2026-11-09T19:07:40.900Z
+8800,5g_1,-73,46.9,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,39.8,0,2026-11-09T19:07:40.900Z
+9000,wifi_1,-46,30.7,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,44,0,2026-11-09T19:07:41.101Z
+9000,5g_1,-73,47.2,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,44,0,2026-11-09T19:07:41.101Z
+9200,wifi_1,-46,30.5,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,48.3,0,2026-11-09T19:07:41.309Z
+9200,5g_1,-73,47.7,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,48.3,0,2026-11-09T19:07:41.309Z
+9400,wifi_1,-46,30.7,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,5g_1,wifi_1,STABLE,manual,52.8,0,2026-11-09T19:07:41.509Z
+9400,5g_1,-73,47.6,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,5g_1,wifi_1,STABLE,manual,52.8,0,2026-11-09T19:07:41.509Z
+9600,wifi_1,-46,30.8,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,5g_1,wifi_1,STABLE,manual,52.4,0,2026-11-09T19:07:41.715Z
+9600,5g_1,-73,47.3,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,5g_1,wifi_1,STABLE,manual,52.4,0,2026-11-09T19:07:41.715Z
+9800,wifi_1,-46,30.9,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,52.2,0,2026-11-09T19:07:41.916Z
+9800,5g_1,-73,47.4,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,52.2,0,2026-11-09T19:07:41.916Z
+10000,wifi_1,-46,31,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:07:42.118Z
+10000,5g_1,-73,47.8,0,4.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:07:42.118Z
+10200,wifi_1,-46,31,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:07:42.322Z
+10200,5g_1,-73,47.4,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:07:42.322Z
+10400,wifi_1,-46,31.2,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.1,0,2026-11-09T19:07:42.523Z
+10400,5g_1,-73,47.5,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.1,0,2026-11-09T19:07:42.523Z
+10600,wifi_1,-46,31.3,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,52.8,0,2026-11-09T19:07:42.725Z
+10600,5g_1,-73,48,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,5g_1,wifi_1,STABLE,manual,52.8,0,2026-11-09T19:07:42.725Z
+10800,wifi_1,-46,31.4,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:42.924Z
+10800,5g_1,-73,48.6,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:42.924Z
+11000,wifi_1,-46,31.4,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:43.129Z
+11000,5g_1,-73,48.8,0,4.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:43.129Z
+11200,wifi_1,-46,31.5,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:07:43.331Z
+11200,5g_1,-73,48.4,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:07:43.331Z
+11400,wifi_1,-46,31.2,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:07:43.531Z
+11400,5g_1,-73,48.2,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:07:43.531Z
+11600,wifi_1,-46,31.6,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.1,0,2026-11-09T19:07:43.736Z
+11600,5g_1,-73,47.8,0,3.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,53.1,0,2026-11-09T19:07:43.736Z
+11800,wifi_1,-46,31.6,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:43.938Z
+11800,5g_1,-73,47.8,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:43.938Z
+12000,wifi_1,-46,31.5,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:44.138Z
+12000,5g_1,-73,47.8,0,2.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:44.138Z
+12200,wifi_1,-46,31.2,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:44.346Z
+12200,5g_1,-73,48.6,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:44.346Z
+12400,wifi_1,-46,31.3,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:07:44.545Z
+12400,5g_1,-73,48.7,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:07:44.545Z
+12600,wifi_1,-46,31,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:44.748Z
+12600,5g_1,-73,48.4,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:44.748Z
+12800,wifi_1,-46,31.3,0,2.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:44.952Z
+12800,5g_1,-73,48.5,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:44.952Z
+13000,wifi_1,-46,31.5,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:45.154Z
+13000,5g_1,-73,48.4,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:45.154Z
+13200,wifi_1,-46,31.4,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:07:45.361Z
+13200,5g_1,-73,48.4,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:07:45.361Z
+13400,wifi_1,-46,31.2,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.561Z
+13400,5g_1,-73,48,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.561Z
+13600,wifi_1,-46,31.2,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.760Z
+13600,5g_1,-73,48,0,3.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.760Z
+13800,wifi_1,-46,31,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.960Z
+13800,5g_1,-73,48.6,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:07:45.960Z
+14000,wifi_1,-46,31,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:07:46.160Z
+14000,5g_1,-73,48.6,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:07:46.160Z
+14200,wifi_1,-46,31.5,0,2.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:46.364Z
+14200,5g_1,-73,49.1,0,4.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:46.364Z
+14400,wifi_1,-46,31.8,0,3.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:46.564Z
+14400,5g_1,-73,49.3,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.5,0,2026-11-09T19:07:46.564Z
+14600,wifi_1,-46,31.5,0,3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:46.774Z
+14600,5g_1,-73,48.9,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:07:46.774Z
+14800,wifi_1,-46,31.3,0,3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:46.974Z
+14800,5g_1,-73,48,0,3.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:07:46.974Z
+15000,wifi_1,-46,31.5,0,3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:07:47.182Z
+15000,5g_1,-73,48,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:07:47.182Z
+15200,wifi_1,-46,31.3,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,52,0,2026-11-09T19:07:47.382Z
+15200,5g_1,-73,47.3,0,2.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,52,0,2026-11-09T19:07:47.382Z
+15400,wifi_1,-46,31.2,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.6,0,2026-11-09T19:07:47.585Z
+15400,5g_1,-73,47.5,0,3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.6,0,2026-11-09T19:07:47.585Z
+15600,wifi_1,-46,31.1,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:07:47.787Z
+15600,5g_1,-73,47.9,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:07:47.787Z
+15800,wifi_1,-46,31.4,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:47.989Z
+15800,5g_1,-73,48.3,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:47.989Z
+16000,wifi_1,-46,31.4,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,54.7,0,2026-11-09T19:07:48.190Z
+16000,5g_1,-73,48.6,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.7,0,2026-11-09T19:07:48.190Z
+16200,wifi_1,-46,30.9,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:07:48.393Z
+16200,5g_1,-73,48.7,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:07:48.393Z
+16400,wifi_1,-46,30.8,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:07:48.592Z
+16400,5g_1,-73,48.6,0,4.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:07:48.592Z
+16600,wifi_1,-46,31.2,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,55.1,0,2026-11-09T19:07:48.799Z
+16600,5g_1,-73,49.2,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55.1,0,2026-11-09T19:07:48.799Z
+16800,wifi_1,-46,31.2,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,55,0,2026-11-09T19:07:49.001Z
+16800,5g_1,-73,49.3,0,5.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,55,0,2026-11-09T19:07:49.001Z
+17000,wifi_1,-46,31.2,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,49,5g_1,wifi_1,STABLE,manual,54.8,0,2026-11-09T19:07:49.205Z
+17000,5g_1,-73,48.9,0,5.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,54.8,0,2026-11-09T19:07:49.205Z
+17200,wifi_1,-46,31.9,0,2.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:07:49.406Z
+17200,5g_1,-73,49.1,0,5.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:07:49.406Z
+17400,wifi_1,-46,31.7,0,2.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,5g_1,wifi_1,STABLE,manual,55.3,0,2026-11-09T19:07:49.609Z
+17400,5g_1,-73,49.2,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,55.3,0,2026-11-09T19:07:49.609Z
+17600,wifi_1,-46,31.5,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.5,0,2026-11-09T19:07:49.810Z
+17600,5g_1,-73,48.3,0,4.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.5,0,2026-11-09T19:07:49.810Z
+17800,wifi_1,-46,31.4,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:07:50.013Z
+17800,5g_1,-73,48.2,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:07:50.013Z
+18000,wifi_1,-46,31.3,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:50.215Z
+18000,5g_1,-73,48.6,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:50.215Z
+18200,wifi_1,-46,31.2,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:50.428Z
+18200,5g_1,-73,48.8,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:07:50.428Z
+18400,wifi_1,-46,31.1,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,49.7,0,2026-11-09T19:07:50.633Z
+18400,5g_1,-73,48.4,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,49.7,0,2026-11-09T19:07:50.633Z
+18600,wifi_1,-46,31,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,45.8,0,2026-11-09T19:07:50.833Z
+18600,5g_1,-73,48.4,0,4.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,45.8,0,2026-11-09T19:07:50.833Z
+18800,wifi_1,-46,30.7,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,41.8,0,2026-11-09T19:07:51.035Z
+18800,5g_1,-73,47.8,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,41.8,0,2026-11-09T19:07:51.035Z
+19000,wifi_1,-46,30.6,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,37,0,2026-11-09T19:07:51.235Z
+19000,5g_1,-73,47.3,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,37,0,2026-11-09T19:07:51.235Z
+19200,wifi_1,-46,30.3,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:07:51.435Z
+19200,5g_1,-73,48.1,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:07:51.435Z
+19400,wifi_1,-46,30.4,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:51.636Z
+19400,5g_1,-73,48.2,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:51.636Z
+19600,wifi_1,-46,30.3,0,1.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:51.845Z
+19600,5g_1,-73,48.3,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:51.845Z
+19800,wifi_1,-46,30.2,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:52.045Z
+19800,5g_1,-73,48.2,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:52.045Z
+20000,wifi_1,-46,30.2,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:52.250Z
+20000,5g_1,-73,48,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:52.250Z
+20200,wifi_1,-46,30.1,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:07:52.459Z
+20200,5g_1,-73,47.2,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:07:52.459Z
+20400,wifi_1,-46,30.2,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:52.664Z
+20400,5g_1,-73,47.7,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:52.664Z
+20600,wifi_1,-46,30.2,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:52.865Z
+20600,5g_1,-73,47.9,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:52.865Z
+20800,wifi_1,-46,30.2,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:53.071Z
+20800,5g_1,-73,48.1,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.4,0,2026-11-09T19:07:53.071Z
+21000,wifi_1,-46,30.2,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.273Z
+21000,5g_1,-73,48.2,0,4.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.273Z
+21200,wifi_1,-46,30,0,1.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.475Z
+21200,5g_1,-73,48.1,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.475Z
+21400,wifi_1,-46,30,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.679Z
+21400,5g_1,-73,47.6,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:53.679Z
+21600,wifi_1,-46,30,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:53.882Z
+21600,5g_1,-73,47.2,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:53.882Z
+21800,wifi_1,-46,29.9,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:54.086Z
+21800,5g_1,-73,47.1,0,2.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.6,0,2026-11-09T19:07:54.086Z
+22000,wifi_1,-46,30.1,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,49,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:54.288Z
+22000,5g_1,-73,46.9,0,2.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:54.288Z
+22200,wifi_1,-46,30.7,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:54.489Z
+22200,5g_1,-73,46.7,0,2.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:54.489Z
+22400,wifi_1,-46,31,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:54.690Z
+22400,5g_1,-73,46.6,0,2.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:54.690Z
+22600,wifi_1,-46,30.9,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:54.895Z
+22600,5g_1,-73,47,0,2.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:54.895Z
+22800,wifi_1,-46,31.1,0,3.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,49,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:55.099Z
+22800,5g_1,-73,47.6,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:55.099Z
+23000,wifi_1,-46,31.3,0,2.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,52,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:55.303Z
+23000,5g_1,-73,48.7,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:07:55.303Z
+23200,wifi_1,-46,30.9,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:55.504Z
+23200,5g_1,-73,49.5,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:55.504Z
+23400,wifi_1,-46,30.6,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:55.705Z
+23400,5g_1,-73,49.6,0,5.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:55.705Z
+23600,wifi_1,-46,30.6,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:55.909Z
+23600,5g_1,-73,49.3,0,5.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:07:55.909Z
+23800,wifi_1,-46,30,0,1.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:56.110Z
+23800,5g_1,-73,48.8,0,5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.1,0,2026-11-09T19:07:56.110Z
+24000,wifi_1,-46,30,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:07:56.315Z
+24000,5g_1,-73,48.3,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:07:56.315Z
+24200,wifi_1,-46,30,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.9,0,2026-11-09T19:07:56.517Z
+24200,5g_1,-73,47.6,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,30.9,0,2026-11-09T19:07:56.517Z
+24400,wifi_1,-46,30,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.9,0,2026-11-09T19:07:56.725Z
+24400,5g_1,-73,47.6,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,30.9,0,2026-11-09T19:07:56.725Z
+24600,wifi_1,-46,29.9,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:56.925Z
+24600,5g_1,-73,48,0,4.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:56.925Z
+24800,wifi_1,-46,29.9,0,1.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:57.130Z
+24800,5g_1,-73,47.6,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:57.130Z
+25000,wifi_1,-46,29.9,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:57.336Z
+25000,5g_1,-73,46.9,0,2.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31,0,2026-11-09T19:07:57.336Z
+25200,wifi_1,-46,29.8,0,0.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.8,0,2026-11-09T19:07:57.537Z
+25200,5g_1,-73,47.1,0,2.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,30.8,0,2026-11-09T19:07:57.537Z
+25400,wifi_1,-46,29.7,0,0.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.8,0,2026-11-09T19:07:57.738Z
+25400,5g_1,-73,46.8,0,2.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,30.8,0,2026-11-09T19:07:57.738Z
+25600,wifi_1,-46,29.8,0,0.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.7,0,2026-11-09T19:07:57.941Z
+25600,5g_1,-73,46.7,0,2.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,30.7,0,2026-11-09T19:07:57.941Z
+25800,wifi_1,-46,29.7,0,0.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.5,0,2026-11-09T19:07:58.144Z
+25800,5g_1,-73,47,0,2.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,30.5,0,2026-11-09T19:07:58.144Z
+26000,wifi_1,-46,29.7,0,0.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,30.7,0,2026-11-09T19:07:58.346Z
+26000,5g_1,-73,47.5,0,3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,30.7,0,2026-11-09T19:07:58.346Z
+26200,wifi_1,-46,30.6,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.550Z
+26200,5g_1,-73,47.6,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.550Z
+26400,wifi_1,-46,30.7,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.755Z
+26400,5g_1,-73,47.6,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.755Z
+26600,wifi_1,-46,30.6,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.954Z
+26600,5g_1,-73,48.5,0,4.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:07:58.954Z
+26800,wifi_1,-46,31,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:59.155Z
+26800,5g_1,-73,48.5,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.9,0,2026-11-09T19:07:59.155Z
+27000,wifi_1,-46,31,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:59.367Z
+27000,5g_1,-73,48.6,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:07:59.367Z
+27200,wifi_1,-46,30.7,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:59.569Z
+27200,5g_1,-73,48.5,0,4.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:07:59.569Z
+27400,wifi_1,-46,30.8,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:59.771Z
+27400,5g_1,-73,48.2,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:59.771Z
+27600,wifi_1,-46,30.8,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:59.972Z
+27600,5g_1,-73,47.9,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:07:59.972Z
+27800,wifi_1,-46,31,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:00.176Z
+27800,5g_1,-73,48.9,0,4.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:00.176Z
+28000,wifi_1,-46,31,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:08:00.378Z
+28000,5g_1,-73,49,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:08:00.378Z
+28200,wifi_1,-46,30.7,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,35.7,0,2026-11-09T19:08:00.581Z
+28200,5g_1,-73,48.9,0,5.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,35.7,0,2026-11-09T19:08:00.581Z
+28400,wifi_1,-46,31.6,0,3.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,40.1,0,2026-11-09T19:08:00.780Z
+28400,5g_1,-73,49.6,0,6.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,40.1,0,2026-11-09T19:08:00.780Z
+28600,wifi_1,-46,32,0,4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,45.4,0,2026-11-09T19:08:00.987Z
+28600,5g_1,-73,49.7,0,6.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,45.4,0,2026-11-09T19:08:00.987Z
+28800,wifi_1,-46,31.6,0,3.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,49.5,0,2026-11-09T19:08:01.188Z
+28800,5g_1,-73,49.1,0,6.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,49.5,0,2026-11-09T19:08:01.188Z
+29000,wifi_1,-46,31.6,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,54.1,0,2026-11-09T19:08:01.391Z
+29000,5g_1,-73,49,0,5.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,5g_1,wifi_1,STABLE,manual,54.1,0,2026-11-09T19:08:01.391Z
+29200,wifi_1,-46,32.2,0,3.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.7,0,2026-11-09T19:08:01.591Z
+29200,5g_1,-73,49.1,0,5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,54.7,0,2026-11-09T19:08:01.591Z
+29400,wifi_1,-46,32,0,3.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,55.3,0,2026-11-09T19:08:01.790Z
+29400,5g_1,-73,49.4,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,55.3,0,2026-11-09T19:08:01.790Z
+29600,wifi_1,-46,33.2,0,4.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,55.7,0,2026-11-09T19:08:01.994Z
+29600,5g_1,-73,49.9,0,5.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55.7,0,2026-11-09T19:08:01.994Z
+29800,wifi_1,-46,33.5,0,5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,55.9,0,2026-11-09T19:08:02.195Z
+29800,5g_1,-73,49.8,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55.9,0,2026-11-09T19:08:02.195Z
+30000,wifi_1,-46,34.1,0,5.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,55.8,0,2026-11-09T19:08:02.417Z
+30000,5g_1,-73,49.9,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55.8,0,2026-11-09T19:08:02.417Z
+30200,wifi_1,-46,33.5,0,4.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,56,0,2026-11-09T19:08:02.617Z
+30200,5g_1,-73,50.5,0,6.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,56,0,2026-11-09T19:08:02.617Z
+30400,wifi_1,-46,32.4,0,2.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.8,0,2026-11-09T19:08:02.825Z
+30400,5g_1,-73,49.4,0,4.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.8,0,2026-11-09T19:08:02.825Z
+30600,wifi_1,-46,31.2,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:08:03.026Z
+30600,5g_1,-73,49.5,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:08:03.026Z
+30800,wifi_1,-46,31.3,0,1.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:03.230Z
+30800,5g_1,-73,49.2,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:03.230Z
+31000,wifi_1,-46,31.4,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:08:03.430Z
+31000,5g_1,-73,49.4,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53.9,0,2026-11-09T19:08:03.430Z
+31200,wifi_1,-46,32.1,0,2.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:08:03.636Z
+31200,5g_1,-73,48.5,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:08:03.636Z
+31400,wifi_1,-46,32.2,0,2.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,54,0,2026-11-09T19:08:03.839Z
+31400,5g_1,-73,48.9,0,5.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,54,0,2026-11-09T19:08:03.839Z
+31600,wifi_1,-46,32.4,0,3.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,54.1,0,2026-11-09T19:08:04.043Z
+31600,5g_1,-73,48.7,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,54.1,0,2026-11-09T19:08:04.043Z
+31800,wifi_1,-46,32,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,54.4,0,2026-11-09T19:08:04.245Z
+31800,5g_1,-73,48.9,0,5.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,5g_1,wifi_1,STABLE,manual,54.4,0,2026-11-09T19:08:04.245Z
+32000,wifi_1,-46,31.6,0,2.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,54.4,0,2026-11-09T19:08:04.449Z
+32000,5g_1,-73,48.7,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,5g_1,wifi_1,STABLE,manual,54.4,0,2026-11-09T19:08:04.449Z
+32200,wifi_1,-46,31.1,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:04.650Z
+32200,5g_1,-73,49,0,5.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,52,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:04.650Z
+32400,wifi_1,-46,31.6,0,1.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53.7,0,2026-11-09T19:08:04.850Z
+32400,5g_1,-73,48.1,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,53.7,0,2026-11-09T19:08:04.850Z
+32600,wifi_1,-46,32.2,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:08:05.050Z
+32600,5g_1,-73,48.3,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,53.3,0,2026-11-09T19:08:05.050Z
+32800,wifi_1,-46,32.5,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:08:05.250Z
+32800,5g_1,-73,48.3,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:08:05.250Z
+33000,wifi_1,-46,32.1,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:08:05.454Z
+33000,5g_1,-73,48.4,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.7,0,2026-11-09T19:08:05.454Z
+33200,wifi_1,-46,32,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.4,0,2026-11-09T19:08:05.655Z
+33200,5g_1,-73,47.8,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.4,0,2026-11-09T19:08:05.655Z
+33400,wifi_1,-46,31.7,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:08:05.865Z
+33400,5g_1,-73,48.3,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,5g_1,wifi_1,STABLE,manual,52.3,0,2026-11-09T19:08:05.865Z
+33600,wifi_1,-46,31.5,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52,0,2026-11-09T19:08:06.071Z
+33600,5g_1,-73,48.2,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,48,5g_1,wifi_1,STABLE,manual,52,0,2026-11-09T19:08:06.071Z
+33800,wifi_1,-46,31.5,0,2.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,52.5,0,2026-11-09T19:08:06.274Z
+33800,5g_1,-73,48.4,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,52.5,0,2026-11-09T19:08:06.274Z
+34000,wifi_1,-46,32.1,0,2.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:08:06.474Z
+34000,5g_1,-73,48.6,0,3.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,53,0,2026-11-09T19:08:06.474Z
+34200,wifi_1,-46,32.5,0,3.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:08:06.675Z
+34200,5g_1,-73,48.5,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,52.9,0,2026-11-09T19:08:06.675Z
+34400,wifi_1,-46,32.7,0,4.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:08:06.880Z
+34400,5g_1,-73,48.6,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,5g_1,wifi_1,STABLE,manual,53.4,0,2026-11-09T19:08:06.880Z
+34600,wifi_1,-46,32.2,0,3.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:08:07.084Z
+34600,5g_1,-73,48.2,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,5g_1,wifi_1,STABLE,manual,53.2,0,2026-11-09T19:08:07.084Z
+34800,wifi_1,-46,32.2,0,3.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:07.286Z
+34800,5g_1,-73,48.2,0,4.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:07.286Z
+35000,wifi_1,-46,31.6,0,2.8,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,55,0,2026-11-09T19:08:07.490Z
+35000,5g_1,-73,48.8,0,5.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55,0,2026-11-09T19:08:07.490Z
+35200,wifi_1,-46,30.9,0,1.7,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:08:07.693Z
+35200,5g_1,-73,48.8,0,5.2,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:08:07.693Z
+35400,wifi_1,-46,33,0,3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,55.6,0,2026-11-09T19:08:07.896Z
+35400,5g_1,-73,49.3,0,5.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,55.6,0,2026-11-09T19:08:07.896Z
+35600,wifi_1,-46,33.6,0,3.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,56.6,0,2026-11-09T19:08:08.099Z
+35600,5g_1,-73,49.3,0,5.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,56.6,0,2026-11-09T19:08:08.099Z
+35800,wifi_1,-46,34.3,0,4.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,5g_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:08.301Z
+35800,5g_1,-73,49.6,0,5.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:08.301Z
+36000,wifi_1,-46,34.7,0,5.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,49,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:08.503Z
+36000,5g_1,-73,51,0,6.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:08.503Z
+36200,wifi_1,-46,34.7,0,4.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:08.707Z
+36200,5g_1,-73,50.8,0,6.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:08.707Z
+36400,wifi_1,-46,32.6,0,3.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,5g_1,wifi_1,STABLE,manual,56,0,2026-11-09T19:08:08.910Z
+36400,5g_1,-73,50.6,0,6.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,5g_1,wifi_1,STABLE,manual,56,0,2026-11-09T19:08:08.910Z
+36600,wifi_1,-46,32.5,0,3.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:09.116Z
+36600,5g_1,-73,51.6,0,7.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,56.5,0,2026-11-09T19:08:09.116Z
+36800,wifi_1,-46,31.7,0,1.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,56.6,0,2026-11-09T19:08:09.316Z
+36800,5g_1,-73,51.5,0,7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,56.6,0,2026-11-09T19:08:09.316Z
+37000,wifi_1,-46,31.3,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:08:09.527Z
+37000,5g_1,-73,49.1,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,5g_1,wifi_1,STABLE,manual,53.8,0,2026-11-09T19:08:09.527Z
+37200,wifi_1,-46,31.7,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:08:09.730Z
+37200,5g_1,-73,49.9,0,5.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,5g_1,wifi_1,STABLE,manual,54.6,0,2026-11-09T19:08:09.730Z
+37400,wifi_1,-46,31.8,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:08:09.935Z
+37400,5g_1,-73,50.4,0,6.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,5g_1,wifi_1,STABLE,manual,55.2,0,2026-11-09T19:08:09.935Z
+37600,wifi_1,-46,31.8,0,2.4,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:10.138Z
+37600,5g_1,-73,49.3,0,5.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,5g_1,wifi_1,STABLE,manual,54.3,0,2026-11-09T19:08:10.138Z
+37800,wifi_1,-46,31.7,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:10.339Z
+37800,5g_1,-73,50,0,6.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,54.9,0,2026-11-09T19:08:10.339Z
+38000,wifi_1,-46,31.9,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,52.5,0,2026-11-09T19:08:10.539Z
+38000,5g_1,-73,50.6,0,6.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,52.5,0,2026-11-09T19:08:10.539Z
+38200,wifi_1,-46,31.4,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,47.4,0,2026-11-09T19:08:10.740Z
+38200,5g_1,-73,49.5,0,4.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,47.4,0,2026-11-09T19:08:10.740Z
+38400,wifi_1,-46,30.9,0,1.5,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,43.2,0,2026-11-09T19:08:10.941Z
+38400,5g_1,-73,49.1,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,43.2,0,2026-11-09T19:08:10.941Z
+38600,wifi_1,-46,30.4,0,1.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,37.9,0,2026-11-09T19:08:11.140Z
+38600,5g_1,-73,49,0,3.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,37.9,0,2026-11-09T19:08:11.140Z
+38800,wifi_1,-46,30.1,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:08:11.350Z
+38800,5g_1,-73,48.7,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.7,0,2026-11-09T19:08:11.350Z
+39000,wifi_1,-46,30,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.2,0,2026-11-09T19:08:11.553Z
+39000,5g_1,-73,48.2,0,2.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.2,0,2026-11-09T19:08:11.553Z
+39200,wifi_1,-46,30,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,31.2,0,2026-11-09T19:08:11.755Z
+39200,5g_1,-73,48.9,0,3.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.2,0,2026-11-09T19:08:11.755Z
+39400,wifi_1,-46,30.1,0,1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:08:11.957Z
+39400,5g_1,-73,49.1,0,3.8,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:08:11.957Z
+39600,wifi_1,-46,30.1,0,0.9,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:08:12.158Z
+39600,5g_1,-73,49.1,0,4.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.5,0,2026-11-09T19:08:12.158Z
+39800,wifi_1,-46,30.1,0,1.1,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:08:12.363Z
+39800,5g_1,-73,48.3,0,3.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.3,0,2026-11-09T19:08:12.363Z
+40000,wifi_1,-46,30.3,0,1.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:12.567Z
+40000,5g_1,-73,48.9,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:12.567Z
+40200,wifi_1,-46,30.7,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:08:12.769Z
+40200,5g_1,-73,48.3,0,4.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.5,0,2026-11-09T19:08:12.769Z
+40400,wifi_1,-46,30.6,0,2.2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,49,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:12.971Z
+40400,5g_1,-73,48.4,0,5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:12.971Z
+40600,wifi_1,-46,30.7,0,2.3,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:13.171Z
+40600,5g_1,-73,48.8,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:13.171Z
+40800,wifi_1,-46,31.1,0,2.6,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,33.1,0,2026-11-09T19:08:13.373Z
+40800,5g_1,-73,50,0,6.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,33.1,0,2026-11-09T19:08:13.373Z
+41000,wifi_1,-46,30.8,0,2,1201,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:13.574Z
+41000,5g_1,-73,49.9,0,5.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.6,0,2026-11-09T19:08:13.574Z
+41200,wifi_1,-46,30.4,0,1.6,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:08:13.775Z
+41200,5g_1,-73,49.5,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.2,0,2026-11-09T19:08:13.775Z
+41400,wifi_1,-46,30.9,0,2.1,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.9,0,2026-11-09T19:08:13.985Z
+41400,5g_1,-73,49.3,0,4.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.9,0,2026-11-09T19:08:13.985Z
+41600,wifi_1,-46,31.1,0,2.2,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,33.1,0,2026-11-09T19:08:14.186Z
+41600,5g_1,-73,49.1,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,33.1,0,2026-11-09T19:08:14.186Z
+41800,wifi_1,-46,30.9,0,1.8,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,33,0,2026-11-09T19:08:14.388Z
+41800,5g_1,-73,49.2,0,4.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,33,0,2026-11-09T19:08:14.388Z
+42000,wifi_1,-46,31.5,0,2.6,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,33.2,0,2026-11-09T19:08:14.589Z
+42000,5g_1,-73,49.7,0,4.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,33.2,0,2026-11-09T19:08:14.589Z
+42200,wifi_1,-46,31.4,0,2.6,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,51,wifi_1,wifi_1,STABLE,manual,33.3,0,2026-11-09T19:08:14.791Z
+42200,5g_1,-73,50.1,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,33.3,0,2026-11-09T19:08:14.791Z
+42400,wifi_1,-46,30.9,0,1.9,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:14.993Z
+42400,5g_1,-73,51.1,0,6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:14.993Z
+42600,wifi_1,-46,30.7,0,1.9,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:15.195Z
+42600,5g_1,-73,50.7,0,5.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:15.195Z
+42800,wifi_1,-46,30.6,0,1.9,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:15.400Z
+42800,5g_1,-73,50.2,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:15.400Z
+43000,wifi_1,-46,30.1,0,1.3,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:15.602Z
+43000,5g_1,-73,49.8,0,5.5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:15.602Z
+43200,wifi_1,-46,30.1,0,1.2,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:08:15.807Z
+43200,5g_1,-73,49.6,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,31.7,0,2026-11-09T19:08:15.807Z
+43400,wifi_1,-46,30.5,0,1.7,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:16.007Z
+43400,5g_1,-73,49.1,0,4.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:16.007Z
+43600,wifi_1,-46,30.6,0,1.5,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:16.211Z
+43600,5g_1,-73,49.4,0,5.7,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:16.211Z
+43800,wifi_1,-46,30.4,0,1.4,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:16.414Z
+43800,5g_1,-73,48.7,0,5.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:16.414Z
+44000,wifi_1,-46,30.9,0,2.1,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:16.613Z
+44000,5g_1,-73,48.5,0,5.3,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:16.613Z
+44200,wifi_1,-46,31,0,2.1,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,51,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:16.821Z
+44200,5g_1,-73,47.9,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,wifi_1,wifi_1,STABLE,manual,32.4,0,2026-11-09T19:08:16.821Z
+44400,wifi_1,-46,30.8,0,1.7,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.022Z
+44400,5g_1,-73,47.5,0,4.9,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.022Z
+44600,wifi_1,-46,30.6,0,1.6,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:17.225Z
+44600,5g_1,-73,46.8,0,3.6,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,31.8,0,2026-11-09T19:08:17.225Z
+44800,wifi_1,-46,30.8,0,1.9,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.426Z
+44800,5g_1,-73,48.3,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.426Z
+45000,wifi_1,-46,30.6,0,1.5,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,49,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:17.629Z
+45000,5g_1,-73,48.9,0,3.4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,wifi_1,wifi_1,STABLE,manual,32.1,0,2026-11-09T19:08:17.629Z
+45200,wifi_1,-46,30.6,0,1.6,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.830Z
+45200,5g_1,-73,49.3,0,4,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:17.830Z
+45400,wifi_1,-46,30.6,0,1.7,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:18.032Z
+45400,5g_1,-73,51,0,5,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32,0,2026-11-09T19:08:18.032Z
+45600,wifi_1,-46,30.6,0,1.9,613,true,-46,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Radisson_Rewards,50,0,51,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:18.233Z
+45600,5g_1,-73,51.4,0,5.1,25,true,-103,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,wifi_1,wifi_1,STABLE,manual,32.3,0,2026-11-09T19:08:18.233Z

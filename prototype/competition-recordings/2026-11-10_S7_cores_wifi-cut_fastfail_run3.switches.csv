@@ -1,0 +1,3 @@
+switch_no,t_ms,wall_clock,from_path,to_path,reason,decided_by,command_ms,call_packets_sent,call_packets_lost,call_loss_pct,longest_gap_ms,worst_call_rtt_ms,tunnel_seen_on
+1,11200,2026-11-09T21:05:27.983Z,wifi_1,5g_1,SEND_ERROR,safety,0.1,150,2,1.3,40,66.6,Mobile (tunnel KB/s Wi-Fi 0; Mobile 7.4; relay re-pointed 1x)
+2,40800,2026-11-09T21:05:59.154Z,5g_1,wifi_1,BETTER_CANDIDATE,CoReS,0.1,83,0,0,0,67.2,Mobile (tunnel KB/s Wi-Fi 2; Mobile 6.7; relay re-pointed 2x)

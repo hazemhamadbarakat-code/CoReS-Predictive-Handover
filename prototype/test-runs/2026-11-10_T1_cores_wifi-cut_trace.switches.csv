@@ -1,0 +1,2 @@
+switch_no,t_ms,wall_clock,from_path,to_path,reason,decided_by,command_ms,call_packets_sent,call_packets_lost,call_loss_pct,longest_gap_ms,worst_call_rtt_ms,tunnel_seen_on
+1,11200,2026-11-09T20:44:09.215Z,wifi_1,5g_1,LINK_DOWN,safety,0.1,150,18,12,360,80,Mobile (tunnel KB/s Wi-Fi 0; Mobile 8; relay re-pointed 2x)

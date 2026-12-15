@@ -1,0 +1,55 @@
+{
+  "file": "2026-11-10_S7_baseline_wifi-cut_run2.csv",
+  "switchesFile": "2026-11-10_S7_baseline_wifi-cut_run2.switches.csv",
+  "mode": "watch",
+  "dryRun": false,
+  "selfTest": false,
+  "started": "2026-11-09T21:01:30.097Z",
+  "stopped": "2026-11-09T21:02:17.905Z",
+  "seconds": 42.4,
+  "computer": "Matebook-D16",
+  "server": "<SERVER_IP>:9000",
+  "tunnelEcho": "10.8.0.1:9000",
+  "wifiAdapter": "Wi-Fi",
+  "cellAdapter": "Ethernet 3",
+  "phoneSim": 0,
+  "phoneOperator": "e&",
+  "wifiNetwork": null,
+  "algorithm": "handover-core.js arm E (predictive make-before-break), default settings, unchanged",
+  "switching": "none (watch mode: WireGuard and Windows choose the path)",
+  "tunnelBytesSent": {
+    "wifi": 0,
+    "mobile": 0
+  },
+  "relayRepointed": 0,
+  "safetyRule": "Outside the algorithm: traffic is only moved to a path whose own test messages are answered and whose adapter Windows reports connected; if the active adapter loses its connection (checked every 100 ms, LINK_DOWN), shows send errors (SEND_ERROR) or gets no replies for 200 ms (SILENCE) while the other path answers, traffic moves to the other path at once, and the failed path is not used again for 3 s.",
+  "callStream": {
+    "sent": 2250,
+    "answeredInTime": 2247,
+    "lossPct": 0.1
+  },
+  "longestCallOutageMs": 60,
+  "longestCallOutageStartS": 11.6,
+  "callPacketsLost": 3,
+  "wifiCuts": [
+    {
+      "t": 10200,
+      "what": "wifi_off",
+      "wall": "2026-11-09T21:01:42.099Z"
+    },
+    {
+      "t": 27800,
+      "what": "wifi_on",
+      "wall": "2026-11-09T21:02:00.107Z"
+    }
+  ],
+  "overlapMs": 300,
+  "switchList": [],
+  "switches": 0,
+  "meanGapMs": null,
+  "maxGapMs": null,
+  "adjustments": [
+    "Same measurement method and signal adjustments as recorder.js (mobile RSRP + 30 dB, Wi-Fi % converted when no dBm, bandwidth estimates).",
+    "Handover gap = longest run of call-stream packets with no reply within 500 ms, from 1 s before to 2 s after each switch, times 20 ms."
+  ]
+}

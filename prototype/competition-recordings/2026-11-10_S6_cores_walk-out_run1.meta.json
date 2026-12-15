@@ -1,0 +1,56 @@
+{
+  "file": "2026-11-10_S6_cores_walk-out_run1.csv",
+  "switchesFile": "2026-11-10_S6_cores_walk-out_run1.switches.csv",
+  "mode": "cores",
+  "dryRun": false,
+  "selfTest": false,
+  "started": "2026-11-09T20:32:02.073Z",
+  "stopped": "2026-11-09T20:35:09.080Z",
+  "seconds": 180.2,
+  "computer": "Matebook-D16",
+  "server": "<SERVER_IP>:9000",
+  "tunnelEcho": "10.8.0.1:9000",
+  "wifiAdapter": "Wi-Fi",
+  "cellAdapter": "Ethernet 3",
+  "phoneSim": 0,
+  "phoneOperator": "e&",
+  "wifiNetwork": null,
+  "algorithm": "handover-core.js arm E (predictive make-before-break), default settings, unchanged",
+  "switching": "Tunnel relay: WireGuard sends to 127.0.0.1:51821; the relay forwards each encrypted packet to <SERVER_IP>:51820 from the chosen adapter. After a switch, packets go out on both paths for 300 ms (make-before-break). The tunnel address does not change. Each switch records which path the relay sent the tunnel bytes on.",
+  "tunnelBytesSent": {
+    "wifi": 179148,
+    "mobile": 1433652
+  },
+  "relayRepointed": 11,
+  "safetyRule": "Outside the algorithm: traffic is only moved to a path whose own test messages are answered and whose adapter Windows reports connected; if the active adapter loses its connection (checked every 100 ms), traffic moves to the other path at once (LINK_DOWN).",
+  "callStream": {
+    "sent": 9206,
+    "answeredInTime": 9206,
+    "lossPct": 0
+  },
+  "longestCallOutageMs": 0,
+  "longestCallOutageStartS": null,
+  "callPacketsLost": 0,
+  "wifiCuts": [],
+  "overlapMs": 300,
+  "switchList": [
+    {
+      "n": 1,
+      "t_s": 18.4,
+      "from": "wifi_1",
+      "to": "5g_1",
+      "reason": "PREDICTED_FAIL",
+      "by": "CoReS",
+      "lost": 0,
+      "gapMs": 0,
+      "tunnelSeen": "Mobile (tunnel KB/s Wi-Fi 0, Mobile 6.3; relay re-pointed 3x)"
+    }
+  ],
+  "switches": 1,
+  "meanGapMs": 0,
+  "maxGapMs": 0,
+  "adjustments": [
+    "Same measurement method and signal adjustments as recorder.js (mobile RSRP + 30 dB, Wi-Fi % converted when no dBm, bandwidth estimates).",
+    "Handover gap = longest run of call-stream packets with no reply within 500 ms, from 1 s before to 2 s after each switch, times 20 ms."
+  ]
+}

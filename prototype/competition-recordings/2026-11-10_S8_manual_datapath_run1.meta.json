@@ -1,0 +1,89 @@
+{
+  "file": "2026-11-10_S8_manual_datapath_run1.csv",
+  "switchesFile": "2026-11-10_S8_manual_datapath_run1.switches.csv",
+  "mode": "manual",
+  "dryRun": false,
+  "selfTest": false,
+  "started": "2026-11-09T20:57:19.515Z",
+  "stopped": "2026-11-09T20:58:20.424Z",
+  "seconds": 55.6,
+  "computer": "Matebook-D16",
+  "server": "<SERVER_IP>:9000",
+  "tunnelEcho": "10.8.0.1:9000",
+  "wifiAdapter": "Wi-Fi",
+  "cellAdapter": "Ethernet 3",
+  "phoneSim": 0,
+  "phoneOperator": "e&",
+  "wifiNetwork": "Radisson_Rewards",
+  "algorithm": "handover-core.js arm E (predictive make-before-break), default settings, unchanged",
+  "switching": "Tunnel relay: WireGuard sends to 127.0.0.1:51821; the relay forwards each encrypted packet to <SERVER_IP>:51820 from the chosen adapter. After a switch, packets go out on both paths for 300 ms (make-before-break). The tunnel address does not change. Each switch records which path the relay sent the tunnel bytes on.",
+  "tunnelBytesSent": {
+    "wifi": 467816,
+    "mobile": 356024
+  },
+  "relayRepointed": 2,
+  "safetyRule": "Outside the algorithm: traffic is only moved to a path whose own test messages are answered and whose adapter Windows reports connected; if the active adapter loses its connection (checked every 100 ms, LINK_DOWN), shows send errors (SEND_ERROR) or gets no replies for 200 ms (SILENCE) while the other path answers, traffic moves to the other path at once, and the failed path is not used again for 3 s.",
+  "callStream": {
+    "sent": 2900,
+    "answeredInTime": 2900,
+    "lossPct": 0
+  },
+  "longestCallOutageMs": 0,
+  "longestCallOutageStartS": null,
+  "callPacketsLost": 0,
+  "wifiCuts": [],
+  "overlapMs": 300,
+  "switchList": [
+    {
+      "n": 1,
+      "t_s": 10.2,
+      "from": "wifi_1",
+      "to": "5g_1",
+      "reason": "MANUAL",
+      "by": "person",
+      "lost": 0,
+      "gapMs": 0,
+      "tunnelSeen": "Mobile (tunnel KB/s Wi-Fi 0, Mobile 13.9; relay re-pointed 1x)"
+    },
+    {
+      "n": 2,
+      "t_s": 22,
+      "from": "5g_1",
+      "to": "wifi_1",
+      "reason": "MANUAL",
+      "by": "person",
+      "lost": 0,
+      "gapMs": 0,
+      "tunnelSeen": "Wi-Fi (tunnel KB/s Wi-Fi 6.4, Mobile 0; relay re-pointed 1x)"
+    },
+    {
+      "n": 3,
+      "t_s": 33.8,
+      "from": "wifi_1",
+      "to": "5g_1",
+      "reason": "MANUAL",
+      "by": "person",
+      "lost": 0,
+      "gapMs": 0,
+      "tunnelSeen": "Mobile (tunnel KB/s Wi-Fi 0, Mobile 7.8; relay re-pointed 1x)"
+    },
+    {
+      "n": 4,
+      "t_s": 45.6,
+      "from": "5g_1",
+      "to": "wifi_1",
+      "reason": "MANUAL",
+      "by": "person",
+      "lost": 0,
+      "gapMs": 0,
+      "tunnelSeen": "Wi-Fi (tunnel KB/s Wi-Fi 7.6, Mobile 0; relay re-pointed 1x)"
+    }
+  ],
+  "switches": 4,
+  "meanGapMs": 0,
+  "maxGapMs": 0,
+  "adjustments": [
+    "Same measurement method and signal adjustments as recorder.js (mobile RSRP + 30 dB, Wi-Fi % converted when no dBm, bandwidth estimates).",
+    "Handover gap = longest run of call-stream packets with no reply within 500 ms, from 1 s before to 2 s after each switch, times 20 ms."
+  ]
+}

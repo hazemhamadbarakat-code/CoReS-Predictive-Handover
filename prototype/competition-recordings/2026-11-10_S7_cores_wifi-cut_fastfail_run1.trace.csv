@@ -1,0 +1,12 @@
+ms,event,a,b
+0.3,switch,-1,0
+12004.1,cut,1,
+12648.8,fail,0,SEND_ERROR
+12648.9,switch,0,1
+12665.8,senderr,0,
+12865.4,link,0,1
+30002.9,cut,0,
+42937.7,link,0,0
+43257.3,fail,1,SILENCE
+43271.9,fail,1,SILENCE
+43271.9,switch,1,0

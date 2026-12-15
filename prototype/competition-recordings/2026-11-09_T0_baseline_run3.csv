@@ -1,0 +1,603 @@
+t_ms,path_id,rssi_dbm,rtt_ms,loss_pct,jitter_ms,bw_mbps,link_up,rssi_raw_dbm,rssi_source,bw_source,network,probes_counted,probes_lost,replies,wall_clock
+0,wifi_1,-42,28.9,0,1.3,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:43.795Z
+0,5g_1,-39,44.8,0,5.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:43.795Z
+200,wifi_1,-42,29,0,1.2,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:43.999Z
+200,5g_1,-39,44.4,0,4.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:43.999Z
+400,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:36:44.203Z
+400,5g_1,-39,43.8,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:36:44.203Z
+600,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:36:44.405Z
+600,5g_1,-39,43.6,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:44.405Z
+800,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:44.604Z
+800,5g_1,-39,43.1,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:44.604Z
+1000,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:44.808Z
+1000,5g_1,-39,42.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:44.808Z
+1200,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:45.011Z
+1200,5g_1,-39,43.1,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:45.011Z
+1400,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:36:45.213Z
+1400,5g_1,-39,43.3,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:45.213Z
+1600,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:45.418Z
+1600,5g_1,-39,42.9,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:45.418Z
+1800,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:45.621Z
+1800,5g_1,-39,42.8,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:45.621Z
+2000,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:45.821Z
+2000,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:45.821Z
+2200,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:46.025Z
+2200,5g_1,-39,42.8,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:46.025Z
+2400,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:46.225Z
+2400,5g_1,-39,42.6,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:36:46.225Z
+2600,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,51,2026-11-09T06:36:46.429Z
+2600,5g_1,-39,42.6,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:36:46.429Z
+2800,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:46.630Z
+2800,5g_1,-39,42.6,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:46.630Z
+3000,wifi_1,-42,28.3,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:46.833Z
+3000,5g_1,-39,42.2,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:46.833Z
+3200,wifi_1,-42,28.2,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:47.033Z
+3200,5g_1,-39,42.4,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:47.033Z
+3400,wifi_1,-42,28.1,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:47.237Z
+3400,5g_1,-39,42.2,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:47.237Z
+3600,wifi_1,-42,28.2,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:47.439Z
+3600,5g_1,-39,42.4,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:47.439Z
+3800,wifi_1,-42,28.3,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:47.643Z
+3800,5g_1,-39,42.5,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:47.643Z
+4000,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:47.844Z
+4000,5g_1,-39,42.6,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:47.844Z
+4200,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:48.045Z
+4200,5g_1,-39,42.2,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:48.045Z
+4400,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:48.246Z
+4400,5g_1,-39,42.5,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:48.246Z
+4600,wifi_1,-42,28.5,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:48.449Z
+4600,5g_1,-39,42.2,0,1.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:48.449Z
+4800,wifi_1,-42,28.4,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:48.650Z
+4800,5g_1,-39,42.5,0,1.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:48.650Z
+5000,wifi_1,-42,28.4,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:48.853Z
+5000,5g_1,-39,42.6,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:48.853Z
+5200,wifi_1,-42,28.6,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:49.060Z
+5200,5g_1,-39,42.8,0,1.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:36:49.060Z
+5400,wifi_1,-42,28.7,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:49.261Z
+5400,5g_1,-39,43.4,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:49.261Z
+5600,wifi_1,-42,28.6,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:49.462Z
+5600,5g_1,-39,44.1,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:49.462Z
+5800,wifi_1,-42,28.6,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:49.662Z
+5800,5g_1,-39,44,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:49.662Z
+6000,wifi_1,-42,28.5,0,0.5,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:49.862Z
+6000,5g_1,-39,44,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:49.862Z
+6200,wifi_1,-42,28.5,0,0.6,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:50.063Z
+6200,5g_1,-39,44,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:36:50.063Z
+6400,wifi_1,-42,28.6,0,0.9,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:50.262Z
+6400,5g_1,-39,43.6,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:36:50.262Z
+6600,wifi_1,-42,28.6,0,0.9,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:50.466Z
+6600,5g_1,-39,43.2,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:50.466Z
+6800,wifi_1,-42,28.6,0,0.9,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:50.669Z
+6800,5g_1,-39,43.3,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:50.669Z
+7000,wifi_1,-42,28.7,0,1,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:50.870Z
+7000,5g_1,-39,43.4,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:50.870Z
+7200,wifi_1,-42,28.6,0,0.9,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:51.075Z
+7200,5g_1,-39,43.3,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:51.075Z
+7400,wifi_1,-42,28.3,0,0.5,1922,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:51.283Z
+7400,5g_1,-39,42.9,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:51.283Z
+7600,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:51.483Z
+7600,5g_1,-39,42.7,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:51.483Z
+7800,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:51.685Z
+7800,5g_1,-39,42.5,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:36:51.685Z
+8000,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:36:51.888Z
+8000,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:51.888Z
+8200,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:52.089Z
+8200,5g_1,-39,42.6,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:52.089Z
+8400,wifi_1,-42,28.6,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:52.296Z
+8400,5g_1,-39,42.7,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:52.296Z
+8600,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:52.499Z
+8600,5g_1,-39,42.6,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:36:52.499Z
+8800,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:52.703Z
+8800,5g_1,-39,42.7,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:36:52.703Z
+9000,wifi_1,-42,28.6,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:52.905Z
+9000,5g_1,-39,42.7,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:52.905Z
+9200,wifi_1,-42,28.6,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:53.105Z
+9200,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:36:53.105Z
+9400,wifi_1,-42,29.1,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:36:53.306Z
+9400,5g_1,-39,44,0,4.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:36:53.306Z
+9600,wifi_1,-42,28.9,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:53.507Z
+9600,5g_1,-39,44.3,0,4.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:53.507Z
+9800,wifi_1,-42,28.8,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:36:53.708Z
+9800,5g_1,-39,43.9,0,4.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:36:53.708Z
+10000,wifi_1,-42,28.9,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:53.911Z
+10000,5g_1,-39,43.4,0,3.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:53.911Z
+10200,wifi_1,-42,28.9,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:54.112Z
+10200,5g_1,-39,43.6,0,4.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:54.112Z
+10400,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:54.319Z
+10400,5g_1,-39,42.6,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:54.319Z
+10600,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:54.521Z
+10600,5g_1,-39,42.4,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:36:54.521Z
+10800,wifi_1,-42,28.8,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:54.724Z
+10800,5g_1,-39,42.6,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:54.724Z
+11000,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:54.925Z
+11000,5g_1,-39,42.9,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:54.925Z
+11200,wifi_1,-42,28.5,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:55.129Z
+11200,5g_1,-39,42.5,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:55.129Z
+11400,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:55.328Z
+11400,5g_1,-39,42.7,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:55.328Z
+11600,wifi_1,-42,28.2,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:55.528Z
+11600,5g_1,-39,43,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:55.528Z
+11800,wifi_1,-42,28.1,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:55.736Z
+11800,5g_1,-39,43.2,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:55.736Z
+12000,wifi_1,-42,28.2,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:55.937Z
+12000,5g_1,-39,43.2,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:55.937Z
+12200,wifi_1,-42,28.4,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:56.143Z
+12200,5g_1,-39,43.6,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:36:56.143Z
+12400,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:56.346Z
+12400,5g_1,-39,43.2,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:56.346Z
+12600,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:56.559Z
+12600,5g_1,-39,42.9,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:36:56.559Z
+12800,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:56.763Z
+12800,5g_1,-39,43.1,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:56.763Z
+13000,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:56.963Z
+13000,5g_1,-39,42.8,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:56.963Z
+13200,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:36:57.167Z
+13200,5g_1,-39,42.3,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:57.167Z
+13400,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:57.368Z
+13400,5g_1,-39,42.6,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:57.368Z
+13600,wifi_1,-42,28.4,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:57.570Z
+13600,5g_1,-39,42.7,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:57.570Z
+13800,wifi_1,-42,28.3,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:57.772Z
+13800,5g_1,-39,42.5,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:57.772Z
+14000,wifi_1,-42,28.3,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:57.979Z
+14000,5g_1,-39,42.5,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:57.979Z
+14200,wifi_1,-42,28.2,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:58.182Z
+14200,5g_1,-39,43.2,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:36:58.182Z
+14400,wifi_1,-42,28.4,0,0.8,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:58.384Z
+14400,5g_1,-39,43.3,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:58.384Z
+14600,wifi_1,-42,28.4,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:36:58.584Z
+14600,5g_1,-39,42.8,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:36:58.584Z
+14800,wifi_1,-42,28.4,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:58.788Z
+14800,5g_1,-39,42.7,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:58.788Z
+15000,wifi_1,-42,28.4,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:58.990Z
+15000,5g_1,-39,43,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:58.990Z
+15200,wifi_1,-42,28.4,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:59.192Z
+15200,5g_1,-39,42.8,0,1.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:59.192Z
+15400,wifi_1,-42,28.4,0,0.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:59.393Z
+15400,5g_1,-39,42.7,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:36:59.393Z
+15600,wifi_1,-42,28.4,0,0.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:36:59.600Z
+15600,5g_1,-39,42.9,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:36:59.600Z
+15800,wifi_1,-42,28.4,0,0.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:36:59.804Z
+15800,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:36:59.804Z
+16000,wifi_1,-42,28.6,0,0.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:00.003Z
+16000,5g_1,-39,42.8,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:37:00.003Z
+16200,wifi_1,-42,28.6,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:00.205Z
+16200,5g_1,-39,42.4,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:00.205Z
+16400,wifi_1,-42,28.5,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:00.406Z
+16400,5g_1,-39,42.2,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:00.406Z
+16600,wifi_1,-42,28.5,0,0.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:00.607Z
+16600,5g_1,-39,41.9,0,1.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:00.607Z
+16800,wifi_1,-42,29.8,0,3,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:00.808Z
+16800,5g_1,-39,43.8,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:00.808Z
+17000,wifi_1,-42,29.7,0,2.9,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:01.008Z
+17000,5g_1,-39,43.7,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:01.008Z
+17200,wifi_1,-42,29.8,0,2.9,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:01.212Z
+17200,5g_1,-39,43.9,0,4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:01.212Z
+17400,wifi_1,-42,30.1,0,3.3,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:01.414Z
+17400,5g_1,-39,44.5,0,4.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:01.414Z
+17600,wifi_1,-42,30.2,0,2.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:01.618Z
+17600,5g_1,-39,44.4,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:01.618Z
+17800,wifi_1,-42,28.9,0,1.2,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:01.821Z
+17800,5g_1,-39,42.4,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:01.821Z
+18000,wifi_1,-42,29,0,1.2,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:02.023Z
+18000,5g_1,-39,42.9,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:02.023Z
+18200,wifi_1,-42,30.2,0,2.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:02.241Z
+18200,5g_1,-39,43.8,0,4.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:02.241Z
+18400,wifi_1,-42,30.2,0,2.7,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:02.443Z
+18400,5g_1,-39,44,0,4.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:02.443Z
+18600,wifi_1,-42,30.8,0,3.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:02.644Z
+18600,5g_1,-39,44.7,0,4.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:02.644Z
+18800,wifi_1,-42,31.5,0,4.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:02.843Z
+18800,5g_1,-39,46.2,0,5.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:02.843Z
+19000,wifi_1,-42,31.5,0,3.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,52,2026-11-09T06:37:03.046Z
+19000,5g_1,-39,45.9,0,5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:03.046Z
+19200,wifi_1,-42,30.2,0,3,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:03.251Z
+19200,5g_1,-39,45.3,0,4.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:03.251Z
+19400,wifi_1,-42,29.8,0,2.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:03.452Z
+19400,5g_1,-39,44.5,0,4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:03.452Z
+19600,wifi_1,-42,29.3,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:03.657Z
+19600,5g_1,-39,44,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:03.657Z
+19800,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:03.860Z
+19800,5g_1,-39,43,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:03.860Z
+20000,wifi_1,-42,28.6,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:04.060Z
+20000,5g_1,-39,42.7,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:04.060Z
+20200,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:04.266Z
+20200,5g_1,-39,42.7,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:04.266Z
+20400,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:04.469Z
+20400,5g_1,-39,43.2,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:04.469Z
+20600,wifi_1,-42,28.6,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:04.669Z
+20600,5g_1,-39,43,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:04.669Z
+20800,wifi_1,-42,28.6,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:04.879Z
+20800,5g_1,-39,43,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:04.879Z
+21000,wifi_1,-42,28.4,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:05.081Z
+21000,5g_1,-39,43,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:05.081Z
+21200,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:05.285Z
+21200,5g_1,-39,42.8,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:05.285Z
+21400,wifi_1,-42,28.8,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:05.485Z
+21400,5g_1,-39,43,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:05.485Z
+21600,wifi_1,-42,28.8,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:05.695Z
+21600,5g_1,-39,43.1,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:05.695Z
+21800,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:05.899Z
+21800,5g_1,-39,43.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:05.899Z
+22000,wifi_1,-42,28.7,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:06.104Z
+22000,5g_1,-39,43.2,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:06.104Z
+22200,wifi_1,-42,28.2,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:06.313Z
+22200,5g_1,-39,42.9,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:06.313Z
+22400,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:06.527Z
+22400,5g_1,-39,42.8,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:06.527Z
+22600,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:06.727Z
+22600,5g_1,-39,43.2,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:06.727Z
+22800,wifi_1,-42,28.7,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:06.930Z
+22800,5g_1,-39,43,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:06.930Z
+23000,wifi_1,-42,28.6,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:07.131Z
+23000,5g_1,-39,43,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:07.131Z
+23200,wifi_1,-42,28.5,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:07.332Z
+23200,5g_1,-39,43.2,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:07.332Z
+23400,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:07.534Z
+23400,5g_1,-39,42.8,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:07.534Z
+23600,wifi_1,-42,28.4,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:07.734Z
+23600,5g_1,-39,42.7,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:07.734Z
+23800,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:07.936Z
+23800,5g_1,-39,42.7,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:07.936Z
+24000,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:08.143Z
+24000,5g_1,-39,43,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:37:08.143Z
+24200,wifi_1,-42,28.8,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:08.347Z
+24200,5g_1,-39,43.2,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:08.347Z
+24400,wifi_1,-42,28.8,0,0.9,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:08.547Z
+24400,5g_1,-39,43.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:08.547Z
+24600,wifi_1,-42,28.7,0,0.9,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:08.751Z
+24600,5g_1,-39,43.2,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:08.751Z
+24800,wifi_1,-42,28.7,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:08.951Z
+24800,5g_1,-39,43.2,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:08.951Z
+25000,wifi_1,-42,28.7,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:09.152Z
+25000,5g_1,-39,43,0,1.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:09.152Z
+25200,wifi_1,-42,28.6,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:09.360Z
+25200,5g_1,-39,42.7,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:09.360Z
+25400,wifi_1,-42,28.6,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:09.562Z
+25400,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:09.562Z
+25600,wifi_1,-42,28.6,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:09.767Z
+25600,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:09.767Z
+25800,wifi_1,-42,28.4,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:09.966Z
+25800,5g_1,-39,42.4,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:09.966Z
+26000,wifi_1,-42,28.3,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:10.169Z
+26000,5g_1,-39,42.2,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:10.169Z
+26200,wifi_1,-42,28.9,0,1.2,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:10.370Z
+26200,5g_1,-39,42.3,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:10.370Z
+26400,wifi_1,-42,28.9,0,1.2,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:10.579Z
+26400,5g_1,-39,42.3,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:10.579Z
+26600,wifi_1,-42,28.9,0,1.2,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:10.781Z
+26600,5g_1,-39,42.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:10.781Z
+26800,wifi_1,-42,29.1,0,1.3,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:10.984Z
+26800,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:10.984Z
+27000,wifi_1,-42,29.2,0,1.3,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:11.191Z
+27000,5g_1,-39,43,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:11.191Z
+27200,wifi_1,-42,28.4,0,0.5,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:11.393Z
+27200,5g_1,-39,42.6,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:11.393Z
+27400,wifi_1,-42,28.5,0,0.6,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:11.597Z
+27400,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:11.597Z
+27600,wifi_1,-42,28.7,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:11.800Z
+27600,5g_1,-39,42.9,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:11.800Z
+27800,wifi_1,-42,28.7,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:12.001Z
+27800,5g_1,-39,42.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:37:12.001Z
+28000,wifi_1,-42,28.7,0,0.8,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:12.206Z
+28000,5g_1,-39,43.2,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:12.206Z
+28200,wifi_1,-42,29,0,1.1,2162,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:12.409Z
+28200,5g_1,-39,43.5,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:12.409Z
+28400,wifi_1,-42,29,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:12.610Z
+28400,5g_1,-39,43.2,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:12.610Z
+28600,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:12.815Z
+28600,5g_1,-39,42.9,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:12.815Z
+28800,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:13.018Z
+28800,5g_1,-39,43.2,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:13.018Z
+29000,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:13.220Z
+29000,5g_1,-39,42.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:13.220Z
+29200,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:13.420Z
+29200,5g_1,-39,42.7,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:37:13.420Z
+29400,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:13.622Z
+29400,5g_1,-39,42.9,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:13.622Z
+29600,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:13.825Z
+29600,5g_1,-39,43.3,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:13.825Z
+29800,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:14.027Z
+29800,5g_1,-39,43,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:14.027Z
+30000,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:14.231Z
+30000,5g_1,-39,43,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:14.231Z
+30200,wifi_1,-42,28.6,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:14.435Z
+30200,5g_1,-39,44,0,4.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:14.435Z
+30400,wifi_1,-42,28.6,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:14.636Z
+30400,5g_1,-39,44,0,3.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:14.636Z
+30600,wifi_1,-42,28.7,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:14.840Z
+30600,5g_1,-39,44,0,3.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:14.840Z
+30800,wifi_1,-42,28.8,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:15.040Z
+30800,5g_1,-39,44.1,0,3.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:15.040Z
+31000,wifi_1,-42,28.8,0,1.3,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:15.246Z
+31000,5g_1,-39,43.5,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:15.246Z
+31200,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,49,2026-11-09T06:37:15.446Z
+31200,5g_1,-39,42.7,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:15.446Z
+31400,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:15.647Z
+31400,5g_1,-39,42.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:15.647Z
+31600,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,51,2026-11-09T06:37:15.849Z
+31600,5g_1,-39,42.4,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:15.849Z
+31800,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:16.052Z
+31800,5g_1,-39,42.5,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:16.052Z
+32000,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:16.254Z
+32000,5g_1,-39,43.4,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:16.254Z
+32200,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:16.458Z
+32200,5g_1,-39,43.3,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:16.458Z
+32400,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:16.661Z
+32400,5g_1,-39,43.7,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:37:16.661Z
+32600,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:16.865Z
+32600,5g_1,-39,43,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:16.865Z
+32800,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:17.066Z
+32800,5g_1,-39,43.3,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:17.066Z
+33000,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:17.267Z
+33000,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:17.267Z
+33200,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:17.467Z
+33200,5g_1,-39,43.4,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:17.467Z
+33400,wifi_1,-42,28.7,0,0.9,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:17.673Z
+33400,5g_1,-39,43.4,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:17.673Z
+33600,wifi_1,-42,28.6,0,0.7,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:17.876Z
+33600,5g_1,-39,43.7,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:17.876Z
+33800,wifi_1,-42,28.6,0,0.7,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:18.082Z
+33800,5g_1,-39,43.2,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:18.082Z
+34000,wifi_1,-42,28.5,0,0.7,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:18.283Z
+34000,5g_1,-39,42.6,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:18.283Z
+34200,wifi_1,-42,28.6,0,1,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:18.483Z
+34200,5g_1,-39,42.5,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:18.483Z
+34400,wifi_1,-42,28.5,0,0.9,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:18.685Z
+34400,5g_1,-39,42.6,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:18.685Z
+34600,wifi_1,-42,28.7,0,1,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:18.891Z
+34600,5g_1,-39,42.3,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:18.891Z
+34800,wifi_1,-42,28.8,0,0.9,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:19.093Z
+34800,5g_1,-39,43,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:19.093Z
+35000,wifi_1,-42,28.8,0,0.9,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:19.294Z
+35000,5g_1,-39,43.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:19.294Z
+35200,wifi_1,-42,28.5,0,0.6,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:19.494Z
+35200,5g_1,-39,42.8,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:19.494Z
+35400,wifi_1,-42,28.5,0,0.5,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:19.701Z
+35400,5g_1,-39,42.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:19.701Z
+35600,wifi_1,-42,28.4,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:19.902Z
+35600,5g_1,-39,42.6,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:37:19.902Z
+35800,wifi_1,-42,28.4,0,0.4,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:20.108Z
+35800,5g_1,-39,42.4,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:20.108Z
+36000,wifi_1,-42,28.8,0,0.6,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:20.322Z
+36000,5g_1,-39,42.6,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:20.322Z
+36200,wifi_1,-42,29,0,1.3,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:20.527Z
+36200,5g_1,-39,42.7,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:20.527Z
+36400,wifi_1,-42,28.9,0,1.3,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:20.729Z
+36400,5g_1,-39,42.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:20.729Z
+36600,wifi_1,-42,28.8,0,1.3,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:20.931Z
+36600,5g_1,-39,42.5,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:20.931Z
+36800,wifi_1,-42,28.8,0,1.3,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:21.133Z
+36800,5g_1,-39,42.4,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:21.133Z
+37000,wifi_1,-42,28.6,0,0.7,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:21.345Z
+37000,5g_1,-39,42.7,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:21.345Z
+37200,wifi_1,-42,28.4,0,0.5,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:21.545Z
+37200,5g_1,-39,42.7,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:21.545Z
+37400,wifi_1,-42,28.5,0,0.6,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:21.746Z
+37400,5g_1,-39,42.9,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:21.746Z
+37600,wifi_1,-42,28.5,0,0.6,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:21.947Z
+37600,5g_1,-39,43.4,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:21.947Z
+37800,wifi_1,-42,28.4,0,0.5,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:22.149Z
+37800,5g_1,-39,43.2,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:22.149Z
+38000,wifi_1,-42,28.3,0,0.5,1729,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:22.351Z
+38000,5g_1,-39,42.6,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:22.351Z
+38200,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:22.555Z
+38200,5g_1,-39,42.7,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:22.555Z
+38400,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:22.758Z
+38400,5g_1,-39,42.6,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:22.758Z
+38600,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:22.961Z
+38600,5g_1,-39,42.2,0,1.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:22.961Z
+38800,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:23.162Z
+38800,5g_1,-39,42.8,0,1.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:23.162Z
+39000,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:23.363Z
+39000,5g_1,-39,42.6,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:23.363Z
+39200,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:23.564Z
+39200,5g_1,-39,42.3,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:23.564Z
+39400,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:37:23.766Z
+39400,5g_1,-39,42.4,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:37:23.766Z
+39600,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:37:23.966Z
+39600,5g_1,-39,42.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:23.966Z
+39800,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:24.167Z
+39800,5g_1,-39,42.5,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:24.167Z
+40000,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:24.369Z
+40000,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:24.369Z
+40200,wifi_1,-42,28.6,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:24.572Z
+40200,5g_1,-39,43.3,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:24.572Z
+40400,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:24.782Z
+40400,5g_1,-39,43.1,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:24.782Z
+40600,wifi_1,-42,28.3,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:24.985Z
+40600,5g_1,-39,42.6,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:24.985Z
+40800,wifi_1,-42,28.3,0,0.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,49,2026-11-09T06:37:25.187Z
+40800,5g_1,-39,43,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:25.187Z
+41000,wifi_1,-42,28.8,0,1.2,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:25.406Z
+41000,5g_1,-39,42.9,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:37:25.406Z
+41200,wifi_1,-42,28.9,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:25.607Z
+41200,5g_1,-39,42.7,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:25.607Z
+41400,wifi_1,-42,29,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:25.811Z
+41400,5g_1,-39,43,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:25.811Z
+41600,wifi_1,-42,29,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:26.016Z
+41600,5g_1,-39,43.5,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:26.016Z
+41800,wifi_1,-42,28.9,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:26.218Z
+41800,5g_1,-39,43.2,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:26.218Z
+42000,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:26.420Z
+42000,5g_1,-39,43.2,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:26.420Z
+42200,wifi_1,-42,28.4,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:26.623Z
+42200,5g_1,-39,43.4,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:37:26.623Z
+42400,wifi_1,-42,28.4,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:26.825Z
+42400,5g_1,-39,43.3,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:26.825Z
+42600,wifi_1,-42,28.5,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:27.026Z
+42600,5g_1,-39,43.4,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:27.026Z
+42800,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:27.226Z
+42800,5g_1,-39,43.9,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:27.226Z
+43000,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,52,2026-11-09T06:37:27.427Z
+43000,5g_1,-39,43.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:27.427Z
+43200,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:27.629Z
+43200,5g_1,-39,43.6,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:27.629Z
+43400,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:27.834Z
+43400,5g_1,-39,43.7,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:27.834Z
+43600,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:28.038Z
+43600,5g_1,-39,43.2,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:28.038Z
+43800,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:28.240Z
+43800,5g_1,-39,43,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:28.240Z
+44000,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:28.440Z
+44000,5g_1,-39,42.8,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:28.440Z
+44200,wifi_1,-42,28.7,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:28.640Z
+44200,5g_1,-39,42.8,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:28.640Z
+44400,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:28.845Z
+44400,5g_1,-39,42.2,0,2.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:28.845Z
+44600,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:29.045Z
+44600,5g_1,-39,42.8,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:29.045Z
+44800,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:29.247Z
+44800,5g_1,-39,42.9,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:29.247Z
+45000,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:29.449Z
+45000,5g_1,-39,43.1,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:29.449Z
+45200,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:29.652Z
+45200,5g_1,-39,43.6,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:29.652Z
+45400,wifi_1,-42,28.7,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:29.857Z
+45400,5g_1,-39,43.7,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:29.857Z
+45600,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:30.060Z
+45600,5g_1,-39,43.1,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:30.060Z
+45800,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:30.261Z
+45800,5g_1,-39,42.8,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:37:30.261Z
+46000,wifi_1,-42,28.5,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:30.463Z
+46000,5g_1,-39,42.4,0,2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:30.463Z
+46200,wifi_1,-42,28.5,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:30.667Z
+46200,5g_1,-39,42.3,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:30.667Z
+46400,wifi_1,-42,28.3,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:30.868Z
+46400,5g_1,-39,42.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:30.868Z
+46600,wifi_1,-42,28.3,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:31.070Z
+46600,5g_1,-39,43.1,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:31.070Z
+46800,wifi_1,-42,28.4,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:31.273Z
+46800,5g_1,-39,43.2,0,2.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:31.273Z
+47000,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:31.477Z
+47000,5g_1,-39,43.5,0,2.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:31.477Z
+47200,wifi_1,-42,28.3,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:31.681Z
+47200,5g_1,-39,43.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:31.681Z
+47400,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:31.881Z
+47400,5g_1,-39,43.3,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:31.881Z
+47600,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:32.085Z
+47600,5g_1,-39,43.2,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:32.085Z
+47800,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:32.286Z
+47800,5g_1,-39,43.2,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:37:32.286Z
+48000,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:32.490Z
+48000,5g_1,-39,44.3,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:32.490Z
+48200,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:32.690Z
+48200,5g_1,-39,44.3,0,3.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:32.690Z
+48400,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:32.891Z
+48400,5g_1,-39,43.7,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:32.891Z
+48600,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:33.092Z
+48600,5g_1,-39,43.9,0,3.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:33.092Z
+48800,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:33.305Z
+48800,5g_1,-39,43.8,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:33.305Z
+49000,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,50,2026-11-09T06:37:33.505Z
+49000,5g_1,-39,42.7,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:33.505Z
+49200,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:33.709Z
+49200,5g_1,-39,42.8,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:33.709Z
+49400,wifi_1,-42,28.5,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:33.909Z
+49400,5g_1,-39,43,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:33.909Z
+49600,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:34.110Z
+49600,5g_1,-39,43.6,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:34.110Z
+49800,wifi_1,-42,28.3,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:34.314Z
+49800,5g_1,-39,43.9,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:34.314Z
+50000,wifi_1,-42,28.3,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:34.514Z
+50000,5g_1,-39,43.7,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:34.514Z
+50200,wifi_1,-42,28.4,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:34.725Z
+50200,5g_1,-39,44,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,49,2026-11-09T06:37:34.725Z
+50400,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:34.928Z
+50400,5g_1,-39,44,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:34.928Z
+50600,wifi_1,-42,28.5,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:35.133Z
+50600,5g_1,-39,43.4,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:35.133Z
+50800,wifi_1,-42,28.8,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:35.335Z
+50800,5g_1,-39,43.3,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:35.335Z
+51000,wifi_1,-42,28.8,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:35.536Z
+51000,5g_1,-39,43.9,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:35.536Z
+51200,wifi_1,-42,28.7,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:35.738Z
+51200,5g_1,-39,43.8,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:35.738Z
+51400,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:35.941Z
+51400,5g_1,-39,43.7,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:35.941Z
+51600,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:36.141Z
+51600,5g_1,-39,43.6,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:36.141Z
+51800,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:36.346Z
+51800,5g_1,-39,44.3,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:36.346Z
+52000,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:37:36.548Z
+52000,5g_1,-39,44,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,51,2026-11-09T06:37:36.548Z
+52200,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:36.747Z
+52200,5g_1,-39,43.8,0,3.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:36.747Z
+52400,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:36.948Z
+52400,5g_1,-39,43.7,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:36.948Z
+52600,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:37.147Z
+52600,5g_1,-39,43.7,0,3.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:37.147Z
+52800,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:37.349Z
+52800,5g_1,-39,42.8,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:37.349Z
+53000,wifi_1,-42,28.4,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:37.553Z
+53000,5g_1,-39,42.7,0,3.1,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:37.553Z
+53200,wifi_1,-42,28.4,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:37.756Z
+53200,5g_1,-39,42.5,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:37.756Z
+53400,wifi_1,-42,28.5,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,50,2026-11-09T06:37:37.962Z
+53400,5g_1,-39,42.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,51,2026-11-09T06:37:37.962Z
+53600,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:38.167Z
+53600,5g_1,-39,44,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:38.167Z
+53800,wifi_1,-42,28.5,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:38.368Z
+53800,5g_1,-39,43.9,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:38.368Z
+54000,wifi_1,-42,28.5,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:37:38.567Z
+54000,5g_1,-39,44.2,0,3.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,50,2026-11-09T06:37:38.567Z
+54200,wifi_1,-42,28.6,0,0.9,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:38.767Z
+54200,5g_1,-39,44.5,0,4.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:38.767Z
+54400,wifi_1,-42,28.6,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:38.969Z
+54400,5g_1,-39,44.3,0,4.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:38.969Z
+54600,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:39.174Z
+54600,5g_1,-39,43.4,0,3.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:39.174Z
+54800,wifi_1,-42,28.8,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:39.384Z
+54800,5g_1,-39,43.7,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:39.384Z
+55000,wifi_1,-42,28.9,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:39.587Z
+55000,5g_1,-39,43.4,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:39.587Z
+55200,wifi_1,-42,28.8,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:39.789Z
+55200,5g_1,-39,43.4,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:39.789Z
+55400,wifi_1,-42,28.8,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:39.989Z
+55400,5g_1,-39,43.6,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:39.989Z
+55600,wifi_1,-42,28.8,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:40.190Z
+55600,5g_1,-39,43.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:40.190Z
+55800,wifi_1,-42,28.7,0,0.8,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:40.404Z
+55800,5g_1,-39,43.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:40.404Z
+56000,wifi_1,-42,29,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:40.610Z
+56000,5g_1,-39,43.7,0,2.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:40.610Z
+56200,wifi_1,-42,28.9,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:40.816Z
+56200,5g_1,-39,43.9,0,2.7,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:40.816Z
+56400,wifi_1,-42,28.8,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:41.019Z
+56400,5g_1,-39,43.6,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:41.019Z
+56600,wifi_1,-42,28.7,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:41.222Z
+56600,5g_1,-39,43.1,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:41.222Z
+56800,wifi_1,-42,28.6,0,0.7,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:41.424Z
+56800,5g_1,-39,42.7,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,51,2026-11-09T06:37:41.424Z
+57000,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,51,0,51,2026-11-09T06:37:41.625Z
+57000,5g_1,-39,42.8,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,51,0,50,2026-11-09T06:37:41.625Z
+57200,wifi_1,-42,28.3,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,49,0,51,2026-11-09T06:37:41.828Z
+57200,5g_1,-39,42.4,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,49,0,49,2026-11-09T06:37:41.828Z
+57400,wifi_1,-42,28.5,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:42.029Z
+57400,5g_1,-39,43,0,2.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:42.029Z
+57600,wifi_1,-42,28.5,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:42.233Z
+57600,5g_1,-39,43,0,3.3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:42.233Z
+57800,wifi_1,-42,28.3,0,0.6,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:42.434Z
+57800,5g_1,-39,42.6,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:42.434Z
+58000,wifi_1,-42,28.5,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:42.640Z
+58000,5g_1,-39,42.6,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:42.640Z
+58200,wifi_1,-42,28.6,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:42.844Z
+58200,5g_1,-39,42.8,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:42.844Z
+58400,wifi_1,-42,28.5,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:43.048Z
+58400,5g_1,-39,42.3,0,2.8,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:43.048Z
+58600,wifi_1,-42,28.7,0,1.2,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,49,2026-11-09T06:37:43.250Z
+58600,5g_1,-39,42.4,0,2.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:43.250Z
+58800,wifi_1,-42,29,0,1.4,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:43.451Z
+58800,5g_1,-39,42.9,0,2.6,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:43.451Z
+59000,wifi_1,-42,28.9,0,1.2,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:43.650Z
+59000,5g_1,-39,43.3,0,3,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:43.650Z
+59200,wifi_1,-42,28.7,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,51,2026-11-09T06:37:43.855Z
+59200,5g_1,-39,43.5,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:43.855Z
+59400,wifi_1,-42,28.7,0,1.1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:44.056Z
+59400,5g_1,-39,43.9,0,3.2,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:44.056Z
+59600,wifi_1,-42,28.7,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:44.265Z
+59600,5g_1,-39,44.5,0,3.5,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,49,2026-11-09T06:37:44.265Z
+59800,wifi_1,-42,28.4,0,0.5,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:44.472Z
+59800,5g_1,-39,44.6,0,3.9,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:44.472Z
+60000,wifi_1,-42,28.7,0,1,2402,true,-42,netsh_rssi_dbm,link_rate_estimate,Wi-Fi Hamad5-5G,50,0,50,2026-11-09T06:37:44.673Z
+60000,5g_1,-39,44.2,0,3.4,25,true,-69,phone_rsrp_plus_30dB,fixed_estimate,Mobile LTE e&,50,0,50,2026-11-09T06:37:44.673Z

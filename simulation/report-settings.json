@@ -1,0 +1,1 @@
+{"wifiCount":3,"wifiStrengths":[-50,-65,-78],"outages":{"count":3,"duration":3,"target":"wifi"},"parameters":{"prepareFailProb":0,"recoverSlope":0.15,"packetRate":50}}

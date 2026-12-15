@@ -1,0 +1,55 @@
+{
+  "file": "2026-11-09_S3_baseline_wifi-cut_run2.csv",
+  "switchesFile": "2026-11-09_S3_baseline_wifi-cut_run2.switches.csv",
+  "mode": "watch",
+  "dryRun": false,
+  "selfTest": false,
+  "started": "2026-11-09T19:20:17.433Z",
+  "stopped": "2026-11-09T19:21:15.250Z",
+  "seconds": 52.6,
+  "computer": "Matebook-D16",
+  "server": "<SERVER_IP>:9000",
+  "tunnelEcho": "10.8.0.1:9000",
+  "wifiAdapter": "Wi-Fi",
+  "cellAdapter": "Ethernet 3",
+  "phoneSim": 0,
+  "phoneOperator": "e&",
+  "wifiNetwork": "Radisson_Rewards",
+  "algorithm": "handover-core.js arm E (predictive make-before-break), default settings, unchanged",
+  "switching": "none (watch mode: WireGuard and Windows choose the path)",
+  "tunnelBytesSent": {
+    "wifi": 0,
+    "mobile": 0
+  },
+  "relayRepointed": 0,
+  "safetyRule": "Outside the algorithm: traffic is only moved to a path whose own test messages are answered and whose adapter Windows reports connected; if the active adapter loses its connection (checked every 100 ms), traffic moves to the other path at once (LINK_DOWN).",
+  "callStream": {
+    "sent": 2750,
+    "answeredInTime": 2747,
+    "lossPct": 0.1
+  },
+  "longestCallOutageMs": 60,
+  "longestCallOutageStartS": 13.1,
+  "callPacketsLost": 3,
+  "wifiCuts": [
+    {
+      "t": 10000,
+      "what": "wifi_off",
+      "wall": "2026-11-09T19:20:29.436Z"
+    },
+    {
+      "t": 29800,
+      "what": "wifi_on",
+      "wall": "2026-11-09T19:20:49.435Z"
+    }
+  ],
+  "overlapMs": 300,
+  "switchList": [],
+  "switches": 0,
+  "meanGapMs": null,
+  "maxGapMs": null,
+  "adjustments": [
+    "Same measurement method and signal adjustments as recorder.js (mobile RSRP + 30 dB, Wi-Fi % converted when no dBm, bandwidth estimates).",
+    "Handover gap = longest run of call-stream packets with no reply within 500 ms, from 1 s before to 2 s after each switch, times 20 ms."
+  ]
+}
