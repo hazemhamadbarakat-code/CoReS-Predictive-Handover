@@ -12,9 +12,9 @@
 
 *Team Wasl · Advanced Technology Pioneers (ATP) 2026 · EDGE Group "Seamless Connectivity" challenge*
 
-[![CoReS demo video](assets/demo-preview.png)](https://github.com/hazemhamadbarakat-code/CoReS-Predictive-Handover/releases/download/v1.0/CoReS_Demo.mp4)
+[![CoReS demo video](assets/demo-preview.png)](docs/CoReS_Demo.mp4)
 
-▶ **[Watch the 2-minute demo](https://github.com/hazemhamadbarakat-code/CoReS-Predictive-Handover/releases/download/v1.0/CoReS_Demo.mp4)**
+▶ **[Watch the 2-minute demo](docs/CoReS_Demo.mp4)**
 
 </div>
 
